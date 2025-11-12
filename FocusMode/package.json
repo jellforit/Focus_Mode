@@ -1,0 +1,31 @@
+{
+  "name": "focus-mode",
+  "displayName": "Focus Mode",
+  "description": "Режим продуктивности с таймером и историей",
+  "version": "1.2.0",
+  "publisher": "antwerpt",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "focusMode.toggle",
+        "title": "Focus Mode: Toggle"
+      },
+      {
+        "command": "focusMode.showHistory",
+        "title": "Focus Mode: Show History" 
+      },
+      {
+        "command": "focusMode.clearHistory",
+        "title": "Focus Mode: Clean History"
+      }
+    ]
+  },
+  "dependencies": {}
+}
